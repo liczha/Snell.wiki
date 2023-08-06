@@ -13,7 +13,7 @@ Welcome to the Snell wiki!
 
 Debian & Ubuntu 用户依次执行命令（AMD）：
 
-`wget --no-check-certificate -O snell.sh https://raw.githubusercontent.com/liczha/Snell/main/AMD64/snell.sh`<br>
+`wget --no-check-certificate -O snell.sh https://raw.githubusercontent.com/liczha/Snell/main/AMD/snell.sh`<br>
 `chmod +x snell.sh`<br>
 `./snell.sh`
 
@@ -52,7 +52,7 @@ obfs = 混淆方式
 
 卸载Snell服务命令：
 
-`wget --no-check-certificate -O uninstall-snell.sh https://raw.githubusercontent.com/liczha/Snell/main/AMD64/uninstall-snell.sh`<br>
+`wget --no-check-certificate -O uninstall-snell.sh https://raw.githubusercontent.com/liczha/Snell/main/AMD/uninstall-snell.sh`<br>
 `chmod +x uninstall-snell.sh`<br>
 `./uninstall-snell.sh`<br>
 
