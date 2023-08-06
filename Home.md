@@ -19,7 +19,7 @@ Debian & Ubuntu 用户依次执行命令（AMD）：
 
 Debian & Ubuntu 用户依次执行命令（ARM）：
 
-`wget --no-check-certificate -O snell.sh https://raw.githubusercontent.com/liczha/Snell/main/Arm/snell.sh`<br>
+`wget --no-check-certificate -O snell.sh https://raw.githubusercontent.com/liczha/Snell/main/ARM/snell.sh`<br>
 `chmod +x snell.sh`<br>
 `./snell.sh`
 
